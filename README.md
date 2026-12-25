@@ -8,7 +8,7 @@ A skill for Claude that designs brick-built models and makes printable building 
 
 ## What it makes
 
-- A 3D model you can turn around, where 3D Builds is available
+- A 3D model you can turn around, where 3D Builds is available (Opus 5.6 was used for testing and example)
 - A list of every piece, with boxes to check off
 - A PDF booklet with a picture and stud map for each step
 
